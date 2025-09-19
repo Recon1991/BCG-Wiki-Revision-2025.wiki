@@ -8,7 +8,6 @@
 - [Community Servers](Community-Servers)
 - [General Troubleshooting](General-Troubleshooting)
 - [Performance Guide](Performance-Guide)
-- [Mod Lists](Mod-Lists)
 
 ## Modpacks
 - **BigChadGuys Plus (w Cobblemon) - 1.20.1 Fabric**
