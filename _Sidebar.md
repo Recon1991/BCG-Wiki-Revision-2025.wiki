@@ -4,10 +4,18 @@
 - [About](About)
 
 ## Shared Resources
-- [Servers & Multiplayer](Servers-and-Multiplayer)
-- [Community Servers](Community-Servers)
-- [General Troubleshooting](General-Troubleshooting)
-- [Performance Guide](Performance-Guide)
+- [Servers & Multiplayer](Shared-Servers-and-Multiplayer)
+- [Community Servers](Shared-Community-Servers)
+- [General Troubleshooting](Shared-General-Troubleshooting)
+- [Performance Guide](Shared-Performance-Guide)
+
+## Mods
+- [Cobblemon](Mod-Cobblemon)
+- [Create](Mod-Create)
+- [Mythic Metals](Mod-MythicMetals)
+- [Let's Do Series](Mod-Letsdo)
+- [Daily Shop](Mod-DailyShop)
+- [Selling Bin](Mod-SellingBin)
 
 ## Modpacks
 - **BigChadGuys Plus (w Cobblemon) - 1.20.1 Fabric**
@@ -46,7 +54,7 @@
   - [Performance & FAQ](BCG-Minus-FAQ)
 
 ## Support
-- [Discord & Help](Support)
+- [General Support](Support)
 - [Bug Reporting](Bug-Reporting)
 
 ## Credits
