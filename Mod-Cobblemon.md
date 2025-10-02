@@ -25,11 +25,12 @@ You can change these anytime in **Options → Controls → Keybinds**.
 | Action                  | Default Key |
 |--------------------------|-------------|
 | Send out Pokémon         | `R`         |
-| Open Party Menu          | `P`         |
-| Next Pokémon             | `[`         |
-| Previous Pokémon         | `]`         |
-| Throw Poké Ball          | `G`         |
-| Mount Pokémon            | `M`         |
+| Open Party Menu          | `J`         |
+| Next Pokémon             | `↑`         |
+| Previous Pokémon         | `↓`         |
+| Hide Party               | `O`         |
+| Throw Poké Ball          | `R`         |
+| Interact w/ Pokemon      | `Shift + R` |
 
 </details>
 
@@ -41,11 +42,12 @@ You can change these anytime in **Options → Controls → Keybinds**.
 | Action                  | Default Key |
 |--------------------------|-------------|
 | Send out Pokémon         | `R`         |
-| Open Party Menu          | `P`         |
-| Next Pokémon             | `[`         |
-| Previous Pokémon         | `]`         |
-| Throw Poké Ball          | `G`         |
-| Mount Pokémon            | `M`         |
+| Open Party Menu          | `J`         |
+| Next Pokémon             | `↑`         |
+| Previous Pokémon         | `↓`         |
+| Hide Party               | `O`         |
+| Throw Poké Ball          | `R`         |
+| Interact w/ Pokemon      | `Shift + R` |
 
 </details>
 
