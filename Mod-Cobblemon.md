@@ -1,6 +1,6 @@
 # Cobblemon
 > [!NOTE]
-> Cobblemon versions vary between modpacks. Verify the version to better find help/solutions
+> The Cobblemon mod versions vary between modpacks. Verify the version to better find help/solutions
 ---
 ## Cobblemon Info
 
@@ -15,12 +15,12 @@
 ## Cobblemon Keybinds
 
 Below are the **default keybinds** for the Cobblemon mod in our modpacks
-You can change these anytime in **Options → Controls → Keybinds**.
+You can change the keybinds in **Options → Controls → Keybinds**.
 
 ---
 
 <details>
-<summary>BCG+ (Fabric 1.20.1)</summary>
+<summary>BCG Plus (Click to Show)</summary>
 
 | Action                  | Default Key |
 |--------------------------|-------------|
@@ -37,7 +37,7 @@ You can change these anytime in **Options → Controls → Keybinds**.
 ---
 
 <details>
-<summary>Mayview (NeoForge 1.21.1)</summary>
+<summary>Mayview (Click to Show     )</summary>
 
 | Action                  | Default Key |
 |--------------------------|-------------|
@@ -61,4 +61,25 @@ These packs **do not include Cobblemon**, so there are no Cobblemon keybinds ava
 </details>
 
 ## FAQ
-**Spawn Rates**
+
+**Q: Where do cobblemon spawn?**
+A: The Cobbledex ingame shows the spawn location and conditions.  You can also visit the spawn spreadsheet website to see a full list of cobblemon spawns
+
+[BCG+ Cobblemon Spawn Data][1]
+[Mayview Spawn Data][2]
+
+**Q: What Cobblemon are obtainable?**
+A: Refer to the website links below for the list of cobblemon
+
+[BCG+ Cobblemon List][3]
+[Mayview Cobblemon List][4]
+
+**Q: **
+
+
+
+
+[1]: https://docs.google.com/spreadsheets/d/1bphOi2A7DawLSWsk92Y-welkX48UrBKOfE141xIZgdw/edit?usp=sharing
+
+[2]: https://docs.google.com/spreadsheets/d/1mLtW7itOueDcNK_1Rv_hChi8ZJI7278WTIycCpeyEmc/edit?usp=sharing
+
