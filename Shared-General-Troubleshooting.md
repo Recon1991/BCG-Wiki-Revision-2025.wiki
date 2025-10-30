@@ -23,6 +23,7 @@ How to find `latest.log` and crash reports.
 
 ### 2. Game Crashes During Startup 
 **Fix:** Ensure you are using **Java 17 or higher** and have **6–8 GB RAM** allocated.  
+> - **Java 17 Download:** Recommended to use Adoptium Java - [Download Here](https://adoptium.net/temurin/releases/?os=windows&arch=x64&package=jdk&version=17)
 > - **Alternative Launchers:** If using CurseForge Launcher, try [Prism Launcher](https://prismlauncher.org/) or [ATLauncher](https://atlauncher.com/).
 > - **Why it Happens:** Outdated Java or low memory during Forge/Fabric initialization.
 
