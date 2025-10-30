@@ -4,10 +4,10 @@
 - [About](About)
 
 ## Shared Resources
-- [Servers & Multiplayer](Shared-Servers-and-Multiplayer)
-- [Community Servers](Shared-Community-Servers)
-- [General Troubleshooting](Shared-General-Troubleshooting)
-- [Performance Guide](Shared-Performance-Guide)
+- [Servers & Multiplayer](Servers-and-Multiplayer)
+- [Community Servers](Community-Servers)
+- [General Troubleshooting](General-Troubleshooting)
+- [Performance Guide](Performance-Guide)
 
 ## Mods
 - [Cobblemon](Mod-Cobblemon)
