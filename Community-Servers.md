@@ -21,7 +21,7 @@ The BigChadGuys Plus and Mayview Modpacks come bundled with public servers, host
 
 ## Quick Links
 - 🌐 [BigChadGuys Discord](https://discord.gg/B5YQsgSZbR)
--- 🛠️ `#🤝︱support` → Modpack support
+  - 🛠️ `#🤝︱support` → Modpack support
 - 🌐 [Craft Down Under Discord](https://discord.gg/playcdu)
--- 📜 `#server-info` → Details on servers  
--- 🛠️ `#get-support` → Public server-related help
+  - 📜 `#server-info` → Details on servers  
+  - 🛠️ `#get-support` → Public server-related help
