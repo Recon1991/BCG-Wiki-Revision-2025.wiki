@@ -1,6 +1,6 @@
 # General Troubleshooting
 
-## Logs
+### 1: Crash Reports & Log Files
 How to find `latest.log` and crash reports.
 
 1. In the Modpack launcher, navigate to the install folder:
@@ -9,15 +9,7 @@ How to find `latest.log` and crash reports.
    - **CurseForge Launcher:** Right-click your instance → Open Folder
 2. Open the *logs* folder.
 3. Locate the `latest.log` file
-4. *(Recommended)* When sharing log files, upload them to [MC Logs](https://mclo.gs/) and share the mclog link.  MC logs removes critical personal information
-
----
-
-## Common Fixes
-
-### 1. Connection Lost — “Payload may not be larger than 1048578 bytes”  
-**Fix:** Install the [Packet Fixer Mod](https://www.curseforge.com/minecraft/mc-mods/packet-fixer) in the modpack you are playing. Refer to [How to install mods](#)
-> - **Why it Happens:** Minecraft’s default network packet size is too small for large modpacks. The mod safely raises this limit.
+> - **(Recommended)** When sharing log files, first, upload them to [MC Logs](https://mclo.gs/). MC log link will generate which you can share to others.  MC logs removes critical personal information
 
 ---
 
